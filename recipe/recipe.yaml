@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.13.1"
+  version: "0.14.2"
 
 package:
   name: okf-ingest
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/o/okf-ingest/okf_ingest-${{ version }}.tar.gz
-  sha256: 7ffa4d715655d20622f05bdc6c5ec45b390dfbdf3a43d507b89de178f1bcc288
+  sha256: 6083fe1509053bd24df4987bbd32847d3216bc1a42538683c911f67f86374466
 
 build:
   noarch: python
